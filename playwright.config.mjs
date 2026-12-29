@@ -8,7 +8,7 @@ export default defineConfig({
 	fullyParallel: true,
 	outputDir: "test-results",
 	reporter: "list",
-	snapshotPathTemplate: "{testDir}/snapshots/{testFilePath}/{arg}{ext}",
+	snapshotPathTemplate: "{testDir}/snapshots/{platform}/{testFilePath}/{arg}{ext}",
 	use: {
 		baseURL,
 		browserName: "chromium",
